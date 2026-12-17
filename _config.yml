@@ -1,6 +1,5 @@
-remote_theme: pietromenna/jekyll-cayman-theme
+remote_theme: tcbutler320/Jekyll-Theme-Dumbarton
 plugins:
 - jekyll-remote-theme # add this line to the plugins list if you already have one
-# theme: jekyll-theme-cayman
 title: Welcome!
 description: Welcome to my playground
