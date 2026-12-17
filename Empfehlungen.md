@@ -1,3 +1,5 @@
+Hier eine Links an Literatur und weiteren Empfehlungen, die ich ohne Einschränkungen empfehlen kann:
+
 # Bücher
 
 - Digitalisierung: ["Träge Transformation - Welche Denkfehler den digitalen Wandel blockieren" von Sascha Friesike und Johanna Sprondel](https://www.reclam.de/produktdetail/traege-transformation-welche-denkfehler-den-digitalen-wandel-blockieren-9783159619682)
