@@ -1,5 +1,5 @@
-theme: pages-themes/cayman
 plugins:
 - jekyll-remote-theme
+theme: pages-themes/cayman
 title: Welcome!
 description: Welcome to my playground
