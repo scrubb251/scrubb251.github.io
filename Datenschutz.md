@@ -15,8 +15,6 @@ Deutschland
 
 E-Mail: sascha [dot] bendix [at] localroot [dot] de
 
-Weitere Angaben finden Sie im [Impressum](Impressum). Ein Datenschutzbeauftragter ist nicht bestellt, da hierzu keine gesetzliche Pflicht besteht.
-
 ## 2. Hosting bei GitHub Pages und Server-Logfiles
 
 Diese Webseite wird über den Dienst GitHub Pages bereitgestellt. Anbieter ist die GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA („GitHub“), ein Tochterunternehmen der Microsoft Corporation. Für die schnelle Auslieferung der Seite nutzt GitHub ein Content Delivery Network (CDN).
@@ -77,8 +75,8 @@ Um Ihre Rechte auszuüben, genügt eine formlose Nachricht an die oben genannte 
 Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes. Für mich zuständig ist:
 
 Der Hessische Beauftragte für Datenschutz und Informationsfreiheit  
-Gustav-Stresemann-Ring 1  
-65189 Wiesbaden  
+Postfach 3163
+65021 Wiesbaden
 [https://datenschutz.hessen.de](https://datenschutz.hessen.de)
 
 ## 7. Pflicht zur Bereitstellung und automatisierte Entscheidungen
@@ -88,5 +86,3 @@ Sie sind weder gesetzlich noch vertraglich verpflichtet, personenbezogene Daten 
 ## 8. Änderungen dieser Datenschutzerklärung
 
 Ich passe diese Datenschutzerklärung an, wenn sich die Webseite oder die rechtlichen Vorgaben ändern. Es gilt die jeweils hier veröffentlichte Fassung.
-
-Stand: Dezember 2026
