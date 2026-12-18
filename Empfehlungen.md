@@ -1,4 +1,4 @@
-Hier eine Links an Literatur und weiteren Empfehlungen, die ich ohne Einschränkungen empfehlen kann:
+Hier einige Links zu Literatur und weiteren Empfehlungen, die ich ohne Einschränkungen empfehlen kann:
 
 # Bücher
 
@@ -7,7 +7,7 @@ Hier eine Links an Literatur und weiteren Empfehlungen, die ich ohne Einschränk
   - ["Das geht nicht mehr weg" von Andreas O. Loff](https://www.rowohlt.de/buch/andreas-o-loff-das-geht-nicht-mehr-weg-9783499019012)
   - ["Die KI kann mich mal" von Barbara Oberrauter-Zabransky](https://www.kremayr-scheriau.at/bucher-e-books/titel/die-ki-kann-mich-mal/)
 
-# PodCasts
+# Podcasts
 
 ## IT
 
@@ -27,7 +27,7 @@ Hier eine Links an Literatur und weiteren Empfehlungen, die ich ohne Einschränk
 - [Geschichten aus der Geschichte](https://www.geschichte.fm/)
 - [Imperium](https://imperium.podigee.io/)
 - [Kampf der Unternehmen](https://podcasts.apple.com/de/podcast/kampf-der-unternehmen/id1485275017) (Alternativ-Link, da Produzent nicht (mehr) erreichbar)
-- Eine kurze Geschichte über ...](https://podcasts.apple.com/de/podcast/eine-kurze-geschichte-%C3%BCber/id1758917860) (Alternativ-Link, da Produzent nicht (mehr) erreichbar)
+- [Eine kurze Geschichte über ...](https://podcasts.apple.com/de/podcast/eine-kurze-geschichte-%C3%BCber/id1758917860) (Alternativ-Link, da Produzent nicht (mehr) erreichbar)
 
 ## Wissenschaft
 
