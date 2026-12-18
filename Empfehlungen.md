@@ -2,8 +2,12 @@ Hier einige Links zu Literatur und weiteren Empfehlungen, die ich ohne Einschrä
 
 # Bücher
 
-- Digitalisierung: ["Träge Transformation - Welche Denkfehler den digitalen Wandel blockieren"](https://www.reclam.de/produktdetail/traege-transformation-welche-denkfehler-den-digitalen-wandel-blockieren-9783159619682)  von Sascha Friesike und Johanna Sprondel
-- KI:
+## Digitalisierung
+
+  - ["Träge Transformation - Welche Denkfehler den digitalen Wandel blockieren"](https://www.reclam.de/produktdetail/traege-transformation-welche-denkfehler-den-digitalen-wandel-blockieren-9783159619682)  von Sascha Friesike und Johanna Sprondel
+  - ["Baustellen der Nation"](https://lage.link/buch) von Philip Banse und Ulf Buermeyer
+
+## KI
   - ["Das geht nicht mehr weg"](https://www.rowohlt.de/buch/andreas-o-loff-das-geht-nicht-mehr-weg-9783499019012) von Andreas O. Loff
   - ["Die KI kann mich mal"](https://www.kremayr-scheriau.at/bucher-e-books/titel/die-ki-kann-mich-mal/) von Barbara Oberrauter-Zabransky
 
@@ -32,3 +36,7 @@ Hier einige Links zu Literatur und weiteren Empfehlungen, die ich ohne Einschrä
 ## Wissenschaft
 
 - [Methodisch Inkorrekt](https://minkorrekt.de/)
+
+## Politik
+
+- [Lage der Nation](https://lagedernation.org/)
