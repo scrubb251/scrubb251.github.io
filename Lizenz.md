@@ -10,7 +10,7 @@ Sie dürfen die Inhalte zu nicht kommerziellen Zwecken teilen und bearbeiten, we
 
 Das Design dieser Seite basiert auf dem [Cayman Theme von Jason Long](https://jasonlong.github.io/cayman-theme/), das unter der Lizenz [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de) steht ([Lizenztext](https://creativecommons.org/licenses/by/4.0/legalcode.de)).
 
-Änderungen am Design durch den stehen ebenfalls unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Das gilt nur für das Design (Layouts, Includes und Stylesheets), nicht für die Inhalte.
+Änderungen am Design durch den Author stehen ebenfalls unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Das gilt nur für das Design (Layouts, Includes und Stylesheets), nicht für die Inhalte.
 
 ## Verwendete Komponenten
 
