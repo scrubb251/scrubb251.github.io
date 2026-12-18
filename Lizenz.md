@@ -2,7 +2,7 @@
 
 ## Inhalte
 
-Soweit nicht anders angegeben, stehen die Inhalte dieser Seite (Texte, Bilder und sonstige eigene Werke von Sascha Bendix) unter der Lizenz [Creative Commons Namensnennung - Nicht kommerziell 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.de) ([Lizenztext](https://creativecommons.org/licenses/by-nc/4.0/legalcode.de)).
+Soweit nicht anders angegeben, stehen die Inhalte dieser Seite (Texte, Bilder und sonstige eigene Werke) unter der Lizenz [Creative Commons Namensnennung - Nicht kommerziell 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.de) ([Lizenztext](https://creativecommons.org/licenses/by-nc/4.0/legalcode.de)).
 
 Sie dürfen die Inhalte zu nicht kommerziellen Zwecken teilen und bearbeiten, wenn Sie mich als Urheber nennen, einen Link zur Lizenz angeben und auf vorgenommene Änderungen hinweisen. Für eine kommerzielle Nutzung benötigen Sie meine vorherige Zustimmung. Inhalte, die als von Dritten stammend gekennzeichnet sind, unterliegen deren jeweiligen Lizenzbedingungen.
 
@@ -10,7 +10,7 @@ Sie dürfen die Inhalte zu nicht kommerziellen Zwecken teilen und bearbeiten, we
 
 Das Design dieser Seite basiert auf dem [Cayman Theme von Jason Long](https://jasonlong.github.io/cayman-theme/), das unter der Lizenz [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de) steht ([Lizenztext](https://creativecommons.org/licenses/by/4.0/legalcode.de)).
 
-Ich habe das Theme verändert, unter anderem durch einen fixierten Header, einen angepassten Footer und weitere Anpassungen an Layout und Stil. Diese Änderungen am Design stehen ebenfalls unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Das gilt nur für das Design (Layouts, Includes und Stylesheets), nicht für die Inhalte.
+Änderungen am Design durch den stehen ebenfalls unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Das gilt nur für das Design (Layouts, Includes und Stylesheets), nicht für die Inhalte.
 
 ## Verwendete Komponenten
 
@@ -27,7 +27,3 @@ Enthalten in `css/normalize.css` (Version 3.0.2), Copyright © Nicolas Gallagher
 ### Open Sans
 
 Die Schrift Open Sans wird lokal von dieser Seite ausgeliefert (Dateien in `fonts/`, bezogen über [Fontsource](https://fontsource.org/fonts/open-sans)). Copyright 2020 The Open Sans Project Authors ([github.com/googlefonts/opensans](https://github.com/googlefonts/opensans)), lizenziert unter der [SIL Open Font License, Version 1.1](/fonts/OFL.txt).
-
-# Danksagungen
-
-Das Layout dieser Seite basiert auf dem [Cayman Theme von Jason Long](https://jasonlong.github.io/cayman-theme/).
