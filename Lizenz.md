@@ -2,7 +2,9 @@
 
 ## Inhalte
 
-Alle Inhalte dieser Seite (Texte, Bilder und sonstige eigene Werke) sind nicht frei lizenziert. Soweit nicht anders angegeben, liegen alle Rechte bei Sascha Bendix. Eine Nutzung, Vervielfältigung oder Weitergabe über das gesetzlich Erlaubte hinaus bedarf meiner vorherigen Zustimmung.
+Soweit nicht anders angegeben, stehen die Inhalte dieser Seite (Texte, Bilder und sonstige eigene Werke von Sascha Bendix) unter der Lizenz [Creative Commons Namensnennung - Nicht kommerziell 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.de) ([Lizenztext](https://creativecommons.org/licenses/by-nc/4.0/legalcode.de)).
+
+Sie dürfen die Inhalte zu nicht kommerziellen Zwecken teilen und bearbeiten, wenn Sie mich als Urheber nennen, einen Link zur Lizenz angeben und auf vorgenommene Änderungen hinweisen. Für eine kommerzielle Nutzung benötigen Sie meine vorherige Zustimmung. Inhalte, die als von Dritten stammend gekennzeichnet sind, unterliegen deren jeweiligen Lizenzbedingungen.
 
 ## Design
 
