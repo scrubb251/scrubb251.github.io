@@ -9,7 +9,7 @@ Hier einige Links zu Literatur und weiteren Empfehlungen, die ich ohne Einschrä
 
 # Podcasts
 
-## IT
+## IT, IT-Sicherheit und Informationssicherheit
 
 - [c't uplink](https://www.heise.de/thema/ct-uplink)
 - [c't 3003](https://www.heise.de/thema/ct-3003)
