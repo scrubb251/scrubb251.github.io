@@ -1,10 +1,10 @@
 # Kurzprofil
 
-**Sascha Bendix** – Informationssicherheit, Operational Resilience und IT-Risiko, Frankfurt am Main
+**Sascha Bendix** – Informationssicherheit, Business Continuity und IT-Risiko, Frankfurt am Main
 
-Ich bin Diplom-Informatiker mit über 15 Jahren Erfahrung in der IT. Meinen Weg habe ich als Systemadministrator mit Fokus auf Linux und Datenbanken in latenzkritischen 24x7-Umgebungen begonnen und mich über die technische Leitung der Infrastruktur und das Security Engineering zur Verantwortung für Informationssicherheit und Business Continuity in regulierten Finanzunternehmen entwickelt.
+Ich bin Diplom-Informatiker und arbeite seit über 15 Jahren in der IT. Angefangen habe ich als Systemadministrator mit Linux und Datenbanken, später habe ich die Infrastruktur geleitet und mich um Security Engineering gekümmert. Heute arbeite ich in der Informationssicherheit und im Business Continuity Management bei Banken und Finanzunternehmen.
 
-Meine Schwerpunkte sind der Aufbau und Betrieb von Managementsystemen für Informationssicherheit (ISO 27001), Informationsrisiko- und Notfallmanagement, Datenschutz sowie die Vorbereitung auf regulatorische Anforderungen wie BAIT und DORA. Ich berate Geschäftsleitung und Fachbereiche, berichte zielgruppengerecht an den Vorstand und bin Ansprechpartner für Prüfungen und Aufsichten.
+Dabei geht es mir vor allem um den Aufbau und Betrieb von Informationssicherheitsmanagement (ISO 27001), um Risiko- und Notfallmanagement und um Datenschutz. Dazu gehört auch, Anforderungen wie BAIT und DORA umzusetzen, Geschäftsleitung und Fachbereiche zu beraten und bei Prüfungen Ansprechpartner zu sein.
 
 ## Stationen
 
