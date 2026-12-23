@@ -1,4 +1,4 @@
-Hier einige Links zu Literatur und weiteren Empfehlungen, die ich ohne Einschränkungen empfehlen kann:
+Hier einige Links zu Literatur und weiteren Empfehlungen, die ich fast jedem Interessierten empfehlen kann:
 
 # Bücher
 
