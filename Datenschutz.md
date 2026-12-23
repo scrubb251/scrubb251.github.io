@@ -13,7 +13,7 @@ Ginnheimer Landstr. 131
 60431 Frankfurt am Main  
 Deutschland
 
-E-Mail: sascha [dot] bendix [at] localroot [dot] de
+E-Mail: <span class="obf-mail" data-m="c2FzY2hhLmJlbmRpeEBsb2NhbHJvb3QuZGU=">sascha [dot] bendix [at] localroot [dot] de</span>
 
 ## 2. Hosting bei GitHub Pages und Server-Logfiles
 
