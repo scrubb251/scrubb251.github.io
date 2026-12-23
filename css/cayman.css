@@ -196,3 +196,5 @@ a:hover { text-decoration: underline; }
 .site-footer-credits { color: rgba(255, 255, 255, 0.7); }
 .site-footer-credits a { color: rgba(255, 255, 255, 0.85); }
 .site-footer-credits a:hover { color: #fff; }
+
+.site-footer-note { margin: 0.75rem 0 0; font-size: 0.75rem; line-height: 1.4; color: #fff; }
